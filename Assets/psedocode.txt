@@ -1,0 +1,8 @@
+// Pseudocode
+
+// prompt user to enter age.
+// store the age entered in the age_variable
+// use if or switch  function to check whether the age enter < or >
+// display either "below 18" or "Above 18" based on the age entered.
+
+  
